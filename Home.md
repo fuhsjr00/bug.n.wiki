@@ -74,3 +74,6 @@ for non-bug.n hotkeys or to reassign bug.n functions.
 
 #### [LICENSE](../blob/master/LICENSE.md)
 > bug.n is licensed under the GNU General Public License version 3.
+
+#### [CREDITS](../blob/master/CREDITS.md)
+> A list of people and projects, which contributed to bug.n.
