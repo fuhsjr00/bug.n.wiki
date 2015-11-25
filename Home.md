@@ -6,8 +6,8 @@ add-on for Microsoft Windows.
 
 This page links the resources available for information on installing and
 running, customizing and using bug.n and for a list of changes made with the
-current version. The resources reside in the `doc` directory of the main
-repository and therefore are not linked with MediaWiki's internal links to
+current version. The resources reside in the `doc` or `usr` directory of the 
+main repository and therefore are not linked with MediaWiki's internal links to
 local pages.
 
 #### [README](../blob/master/README.md)
@@ -46,8 +46,8 @@ description.
 
 ##### [Customizing bug.n](../blob/master/doc/Customization.md)
 > A description on how to customize bug.n by setting configuration variables
-and hotkeys. Also described is a method to re-use the hotkey `Win+L`, which is
-blocked by the Windows function to lock the screen.
+and hotkeys. Also described is a method to re-use the hotkey <kbd>Win</kbd><kbd>L</kbd>, 
+which is blocked by the Windows function to lock the screen.
 
 ##### [Default setting of configuration variables](../blob/master/doc/Default_configuration.md)
 > A list of all configuration variables with their default values and a short
@@ -72,6 +72,9 @@ for non-bug.n hotkeys or to reassign bug.n functions.
 
 ##### [User proposed hotkeys](../blob/master/doc/User-hotkeys.md)
 > Some individual hotkeys, proposed by bug.n users.
+
+##### [Users' Config.ini and screenshots](../blob/master/usr/)
+> A template for `Config.ini` and samples from users with related screenshots.
 
 #### [LICENSE](../blob/master/LICENSE.md)
 > bug.n is licensed under the GNU General Public License version 3.
