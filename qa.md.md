@@ -53,8 +53,8 @@ This way a workspace is not a set of clients but a set of tags. This enables to:
 
 bug.n means tiling window management. It is a play on words.
 
-| tiling window management      |
-|:------------------------------|
+| tiling window management      |                                   |
+|:------------------------------|:----------------------------------|
 | kachelndes Fenster-Management | ↵ translated into german          |
 | KFM                           | ↵ the acronym                     |
 | ka.ef.em                      | ↵ the letters vocalized in german |
