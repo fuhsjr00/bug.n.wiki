@@ -4,7 +4,7 @@
 
 [bug.n default configuration](./configuration_examples/default_01.ini)
 
-![bug.n screenshot](./configuration_examples/default_01.png "Screenshot of bug.n with the default configuration.")
+![Screenshot of bug.n with the default configuration.](./configuration_examples/default_01.ini)
 
 ### dwm look-alike
 
