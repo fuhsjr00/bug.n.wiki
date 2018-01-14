@@ -1,17 +1,17 @@
 === bug.n default ===
 
-[configuration_examples/default_01.ini bug.n default configuration]
+[/configuration_examples/default_01.ini bug.n default configuration]
 
-[[configuration_examples/default_01.png|link=https://raw.githubusercontent.com/wiki/fuhsjr00/bug.n/configuration_examples/default_01.ini|alt=bug.n screenshot|Screenshot of bug.n with the default configuration.]]
+[[/configuration_examples/default_01.png|link=/configuration_examples/default_01.ini|alt=bug.n screenshot|Screenshot of bug.n with the default configuration.]]
 
 === dwm look-alike ===
 
-[https://raw.githubusercontent.com/wiki/fuhsjr00/bug.n/configuration_examples/dwm_01.ini dwm look-alike configuration]
+[https://raw.githubusercontent.com/wiki/fuhsjr00/bug.n/configuration_examples/dwm_01.ini]
 
-[[https://raw.githubusercontent.com/wiki/fuhsjr00/bug.n/configuration_examples/dwm_01.png|link=https://raw.githubusercontent.com/wiki/fuhsjr00/bug.n/configuration_examples/dwm_01.ini|alt=bug.n screenshot|Screenshot of bug.n with a dwm look-alike configuration.]]
+[[https://raw.githubusercontent.com/wiki/fuhsjr00/bug.n/configuration_examples/dwm_01.png]]
 
 === joten's ===
 
 [https://raw.githubusercontent.com/wiki/fuhsjr00/bug.n/configuration_examples/jotent_01.ini joten's bug.n configuration]
 
-[[File:https://raw.githubusercontent.com/wiki/fuhsjr00/bug.n/configuration_examples/joten_01.png|link=https://raw.githubusercontent.com/wiki/fuhsjr00/bug.n/configuration_examples/joten_01.ini|Screenshot of bug.n with joten's configuration.]]
+[[File:https://raw.githubusercontent.com/wiki/fuhsjr00/bug.n/configuration_examples/joten_01.png|Screenshot of bug.n with joten's configuration.]]
