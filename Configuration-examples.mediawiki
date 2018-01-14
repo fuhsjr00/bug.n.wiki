@@ -4,11 +4,19 @@
 
 [[https://github.com/fuhsjr00/bug.n/wiki/configuration_examples/default_01.png|alt=Screenshot of bug.n with the default configuration.]]
 
+[[https://raw.githubusercontent.com/wiki/fuhsjr00/bug.n/Configuration_examples/default_01.png|alt=bug.n screenshot]]
+
 === dwm look-alike ===
 
 [https://raw.githubusercontent.com/wiki/fuhsjr00/bug.n/configuration_examples/dwm_01.ini]
 
 [[https://raw.githubusercontent.com/wiki/fuhsjr00/bug.n/configuration_examples/dwm_01.png|alt=Screenshot of bug.n with a dwm look-alike configuration.]]
+
+[[https://raw.githubusercontent.com/wiki/fuhsjr00/bug.n/Configuration_examples/dwm_01.png|alt=Screenshot of bug.n with a dwm look-alike configuration.]]
+
+[[https://raw.githubusercontent.com/wiki/fuhsjr00/bug.n/Configuration_examples/dwm_01.png|caption=Screenshot of bug.n with a dwm look-alike configuration.]]
+
+[[https://raw.githubusercontent.com/wiki/fuhsjr00/bug.n/Configuration_examples/dwm_01.png|alt=bug.n screenshot]]
 
 === joten's ===
 
