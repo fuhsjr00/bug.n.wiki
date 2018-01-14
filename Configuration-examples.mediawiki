@@ -1,0 +1,17 @@
+### bug.n default
+
+[bug.n default configuration](configuration_examples/default_01.ini)
+
+[[/configuration_examples/default_01.png|alt=bug.n screenshot]]
+
+### dwm look-alike
+
+[dwm look-alike configuration](configuration_examples/dwm_01.ini)
+
+[[./configuration_examples/dwm_01.png|alt=bug.n screenshot]]
+
+### joten's
+
+[joten's configuration](configuration_examples/joten_01.ini)
+
+[[configuration_examples/joten_01.png|alt=bug.n screenshot]]
