@@ -1,4 +1,4 @@
-## bug.n &mdash; Tiling Window Management
+## bug.n &ndash; Tiling Window Management
 
 bug.n is a
 [tiling window manager](https://en.wikipedia.org/wiki/Tiling_window_manager)
@@ -52,7 +52,7 @@ scripting language [AutoHotkey](http://ahkscript.org/download/).
 
 ### Documentation
 
-Please see the [documentation](Documentation.md) for more information on 
+Please see the [documentation](Documentation) for more information on 
 installing and running, customizing and using bug.n and for a list of changes 
 made with the current version, in particular the changes in the user interface
 (configuration variables and hotkeys).
