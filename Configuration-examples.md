@@ -1,15 +1,11 @@
 ### bug.n default
-
 [bug.n default configuration | default_01.ini](Configuration_examples/default_01.ini)
-
-![Screenshot of bug.n with the default configuration.](Configuration_examples/default_01.png "Screenshot of bug.n with the default configuration.")
+[![Screenshot of bug.n with the default configuration.](Configuration_examples/default_01.png "Screenshot of bug.n with the default configuration.")](Configuration_examples/default_01.ini)
 
 ### dwm look-alike
 [dwm look-alike configuration | dwm_01.ini](Configuration_examples/dwm_01.ini)
-![Screenshot of bug.n with a dwm look-alike configuration.](Configuration_examples/dwm_01.png "Screenshot of bug.n with a dwm look-alike configuration.")
+[![Screenshot of bug.n with a dwm look-alike configuration.](Configuration_examples/dwm_01.png "Screenshot of bug.n with a dwm look-alike configuration.")](Configuration_examples/dwm_01.ini)
 
 ### joten's
-
 [joten's bug.n configuration | joten_01.ini](Configuration_examples/joten_01.ini)
-
 [![Screenshot of bug.n with joten's configuration.](Configuration_examples/joten_01.png "Screenshot of bug.n with joten's configuration.")](Configuration_examples/joten_01.ini)
