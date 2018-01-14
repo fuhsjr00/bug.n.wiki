@@ -2,7 +2,7 @@
 
 [bug.n default configuration](configuration_examples/default_01.ini)
 
-[[/configuration_examples/default_01.png|alt=bug.n screenshot]]
+[[https://raw.githubusercontent.com/wiki/fuhsjr00/bug.n/Configuration_examples/default_01.png|alt=bug.n screenshot]]
 
 ### dwm look-alike
 
