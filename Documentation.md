@@ -1,14 +1,7 @@
-## bug.n -- Tiling Window Manager
-
-bug.n is a
-[tiling window manager](https://en.wikipedia.org/wiki/Tiling_window_manager)
-add-on for Microsoft Windows.
-
 This page links the resources available for information on installing and
 running, customizing and using bug.n and for a list of changes made with the
-current version. The resources reside in the `doc` or `usr` directory of the 
-main repository and therefore are not linked with MediaWiki's internal links to
-local pages.
+current version. The resources reside in the `doc` directory of the  main 
+repository and therefore are not linked with internal links to local pages.
 
 #### [README](../blob/master/README.md)
 > A description of what bug.n can do.
