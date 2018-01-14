@@ -1,4 +1,4 @@
-## Table of contents #
+### Table of contents #
 
 * [What is tiling window management?](#what-is-tiling-window-management)
 * [What is a shell replacement?](#what-is-a-shell-replacement)
@@ -6,19 +6,19 @@
 * [What is tagging?](#what-is-tagging)
 * [What does the name "bug.n" mean?](#what-does-the-name-bugn-mean)
 
-## What is tiling window management? #
+### What is tiling window management? #
 
 From Wikipedia, the free encyclopedia:
 
 "In computing, a tiling window manager is a window manager with an organization of the screen into mutually non-overlapping frames, as opposed to the more popular approach of coordinate-based stacking of overlapping objects (windows) that tries to fully emulate the desktop metaphor."
 
-## What is a shell replacement? #
+### What is a shell replacement? #
 
 From Wikipedia, the free encyclopedia:
 
 "In Windows 95 and later versions of Microsoft Windows, the Windows shell is by default explorer.exe (in the Windows folder or one of its subfolders, System32) which displays the icons on the desktop, the taskbar, the Start menu and the file browser. By default, explorer.exe runs automatically when Windows starts. Mostly the shell simply launches other programs on request."
 
-## What is an EWMH compliant window manager? #
+### What is an EWMH compliant window manager? #
 
 From Wikipedia, the free encyclopedia:
 
@@ -26,7 +26,7 @@ From Wikipedia, the free encyclopedia:
 
 Therefor an EWMH compliant window manager is a window manager, that complies to the EWMH standard. You may find examples of EWMH compliant window managers on Wikipedia with the search string "Comparison of X window managers"; i. a. Openbox and those for the desktop environments GNOME, KDE and XFCE.
 
-## What is tagging? #
+### What is tagging? #
 
 From wmii.suckless.org/intro:
 
@@ -53,7 +53,7 @@ This way a workspace is not a set of clients but a set of tags. This enables to:
   * have clients with one tag (so they only appear in one view exclusively).
   * have clients with multiple tags (so they appear in different views, sticky)."
 
-## What does the name "bug.n" mean? #
+### What does the name "bug.n" mean? #
 
 bug.n means tiling window management. It is a play on words.
 
