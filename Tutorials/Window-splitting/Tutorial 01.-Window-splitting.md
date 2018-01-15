@@ -17,16 +17,16 @@ out for yourself. Further a lot of users work with terminals and lots of them,
 and it directly shows a use case which will be helpful to a lot of us. Start 
 bug.n by executing the bug.n exe file, and then launch git bash. It will look 
 something like this: 
-![Picture of command prompt and bug.n at startup](start_up.bmp)
+![Picture of command prompt and bug.n at startup](Tutorials/Window-splitting/start_up.bmp)
 
 Now lets open VIM installed in git bash in the git-bash window, as we will use 
 that for demonstration of the windowing capabilities.
 
-![Picture of VIM opened up showing title bar](1_window.bmp)
+![Picture of VIM opened up showing title bar](Tutorials/Window-splitting/1_window.bmp)
 
 Lets open a second Window (Window_2) and see what happens.
 
-![Picture of 2 VIM windows opened](2_window.bmp)
+![Picture of 2 VIM windows opened](Tutorials/Window-splitting/2_window.bmp)
 
 Existing windows are pushed upon a **stack** to the right of the screen. We 
 will come back to the meaning of stack, and master later. For now just assume 
@@ -38,13 +38,13 @@ configuration, you will have only 1 large master Window, and several smaller
 windows in stack, looking something like this:
 
 Two Windows opened:
-![Picture of 2 VIM windows opened](2_window.bmp)
+![Picture of 2 VIM windows opened](Tutorials/Window-splitting/2_window.bmp)
 
 Three Windows opened:
-![Picture of 3 VIM windows opened](three_windows_opened.bmp)
+![Picture of 3 VIM windows opened](Tutorials/Window-splitting/three_windows_opened.bmp)
 
 Four Windows opened:
-![Picture of 4 VIM windows opened](four_windows_opened.bmp)
+![Picture of 4 VIM windows opened](Tutorials/Window-splitting/four_windows_opened.bmp)
 
 ## Part of the window
 
@@ -62,7 +62,7 @@ tutorials.
 name of the current file.
 4. **Info bar**: displays the time, and date.
 
-![different parts of the bug.n title bar](Window_parts.bmp)
+![different parts of the bug.n title bar](Tutorials/Window-splitting/Window_parts.bmp)
 
 ## Resetting and quitting
 
