@@ -16,7 +16,8 @@ familiar with VIM and git. Git bash comes with VIM installed, so you can try it
 out for yourself. Further a lot of users work with terminals and lots of them, 
 and it directly shows a use case which will be helpful to a lot of us. Start 
 bug.n by executing the bug.n exe file, and then launch git bash. It will look 
-something like this: 
+something like this:
+
 ![Picture of command prompt and bug.n at startup](Tutorials/Window-splitting/start_up.bmp)
 
 Now lets open VIM installed in git bash in the git-bash window, as we will use 
@@ -38,12 +39,15 @@ configuration, you will have only 1 large master Window, and several smaller
 windows in stack, looking something like this:
 
 Two Windows opened:
+
 ![Picture of 2 VIM windows opened](Tutorials/Window-splitting/2_window.bmp)
 
 Three Windows opened:
+
 ![Picture of 3 VIM windows opened](Tutorials/Window-splitting/three_windows_opened.bmp)
 
 Four Windows opened:
+
 ![Picture of 4 VIM windows opened](Tutorials/Window-splitting/four_windows_opened.bmp)
 
 ## Part of the window
@@ -79,5 +83,6 @@ To quit bug.n cleanly use the following hotkey:
 <kbd>Win</kbd><kbd>Ctrl</kbd><kbd>Q</kbd>
 
 ## Sources
-**Tutorial**: [github.com/alphaCTzo7G/bug.n](https://github.com/alphaCTzo7G/bug.n)
-**Basic documentation**: [github.com/fuhsjr00/bug.n/doc](https://github.com/fuhsjr00/bug.n)
+
+* **Tutorial**: [github.com/alphaCTzo7G/bug.n](https://github.com/alphaCTzo7G/bug.n)
+* **Basic documentation**: [github.com/fuhsjr00/bug.n/doc](https://github.com/fuhsjr00/bug.n)

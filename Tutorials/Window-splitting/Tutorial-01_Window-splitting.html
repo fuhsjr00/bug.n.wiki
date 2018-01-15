@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <title>bug.n – dynamic window manager (dwm)</title>
+    <base href="../../">
+    <style>
+      body { width: 700px; }
+      .caption {
+        color: grey;
+        font-size: 80%;
+        font-style: italic;
+        margin: 0;
+      }
+      img { width: 700px; }
+      kbd {
+        background-color: lightgrey;
+        border-bottom: 2px solid grey;
+        border-left: 1px solid grey;
+        border-right: 2px solid grey;
+        border-top: 1px solid grey;
+        border-radius: 2px;
+        margin: 1px;
+        padding: 1px;
+      }
+      p { text-align: justify; }
+      .space-02 { height: 0em; }
+      .space-11 { height: 0em; }
+      .space-18 { height: 0em; }
+      .space-28 { height: 0em; }
+    </style>
+  </head>
+  <body>
+<div id="bug.n-dynamic-window-manager-dwm" class="section level1">
+<h1>bug.n – dynamic window manager (dwm)</h1>
+<div id="launching" class="section level2">
+<h2>Launching</h2>
+<p>Instructions for launching bug.n can be found here: <a href="https://github.com/fuhsjr00/bug.n/blob/master/doc/Installing_and_running.md">Installation</a>.</p>
+</div>
+<div id="introduction" class="section level2">
+<h2>Introduction</h2>
+<p>Using bug.n can be done in pure keyboard control or through some extra mouse handling. See the <a href="https://github.com/fuhsjr00/bug.n/blob/master/doc/Default_hotkeys.md">Default_hotkeys</a> for what are the default bindings. They are used in this tutorial.</p>
+</div>
+<div id="window-model" class="section level2">
+<h2>Window model</h2>
+<p>For this tutorial, we will use git-bash (https://git-for-windows.github.io/), since the target audience is programmers and most programmers are already very familiar with VIM and git. Git bash comes with VIM installed, so you can try it out for yourself. Further a lot of users work with terminals and lots of them, and it directly shows a use case which will be helpful to a lot of us. Start bug.n by executing the bug.n exe file, and then launch git bash. It will look something like this:</p>
+<div class="figure">
+<img src="Tutorials/Window-splitting/start_up.bmp" alt="Picture of command prompt and bug.n at startup" />
+<p class="caption">Picture of command prompt and bug.n at startup</p>
+</div>
+<div class="space-02"></div>
+<p>Now lets open VIM installed in git bash in the git-bash window, as we will use that for demonstration of the windowing capabilities.</p>
+<div class="figure">
+<img src="Tutorials/Window-splitting/1_window.bmp" alt="Picture of VIM opened up showing title bar" />
+<p class="caption">Picture of VIM opened up showing title bar</p>
+</div>
+<div class="space-28"></div>
+<p>Lets open a second Window (Window_2) and see what happens.</p>
+<div class="figure">
+<img src="Tutorials/Window-splitting/2_window.bmp" alt="Picture of 2 VIM windows opened" />
+<p class="caption">Picture of 2 VIM windows opened</p>
+</div>
+<p>Existing windows are pushed upon a <strong>stack</strong> to the right of the screen. We will come back to the meaning of stack, and master later. For now just assume that the Window on the right is <strong>Master</strong> and the window on the left is <strong>stack</strong>. If you open more windows, the newest window will become the master. The previous windows will be put on the stack. As a result, in this current configuration, you will have only 1 large master Window, and several smaller windows in stack, looking something like this:</p>
+<div class="space-18"></div>
+<p>Two Windows opened:</p>
+<div class="figure">
+<img src="Tutorials/Window-splitting/2_window.bmp" alt="Picture of 2 VIM windows opened" />
+<p class="caption">Picture of 2 VIM windows opened</p>
+</div>
+<div class="space-28"></div>
+<p>Three Windows opened:</p>
+<div class="figure">
+<img src="Tutorials/Window-splitting/three_windows_opened.bmp" alt="Picture of 3 VIM windows opened" />
+<p class="caption">Picture of 3 VIM windows opened</p>
+</div>
+<div class="space-28"></div>
+<p>Four Windows opened:</p>
+<div class="figure">
+<img src="Tutorials/Window-splitting/four_windows_opened.bmp" alt="Picture of 4 VIM windows opened" />
+<p class="caption">Picture of 4 VIM windows opened</p>
+</div>
+</div>
+<div class="space-28"></div>
+<div id="part-of-the-window" class="section level2">
+<h2>Part of the window</h2>
+<p>In the default configuration, bug.n hides the default title bar of any window currently opened as best as possible. As a result, you can use the maximum screen real estate possible. It displays a thin bar at the top, which in turn consists of 4 main parts:</p>
+<ol style="list-style-type: decimal">
+<li><strong>Tags</strong>: Tags are like virtual desktop, and each tag can hold multiple windows together.</li>
+<li><strong>Current tiling mode</strong>: This displays the current configuration (Monocole). bug.n has a number of other modes, that we will discuss in upcoming tutorials.</li>
+<li><strong>Title bar</strong>: This displays the name of the application, as well as the name of the current file.</li>
+<li><strong>Info bar</strong>: displays the time, and date.</li>
+</ol>
+<div class="figure">
+<img src="Tutorials/Window-splitting/Window_parts.bmp" alt="different parts of the bug.n title bar" />
+<p class="caption">different parts of the bug.n title bar</p>
+</div>
+</div>
+<div class="space-11"></div>
+<div id="resetting-and-quitting" class="section level2">
+<h2>Resetting and quitting</h2>
+<p>As you learn the ins and outs of how bug.n works, if you have a lot of applications/ fancy GUIs opened and as we work to make bug.n resolve edge cases better, and make it more stable, you may find that its not behaving as expected. The easiest way to get it working is to reset bug.n to its default configuration.</p>
+<p>To reset bug.n cleanly use the following hotkey: <kbd>Win</kbd><kbd>Ctrl</kbd><kbd>R</kbd></p>
+<p>To quit bug.n cleanly use the following hotkey: <kbd>Win</kbd><kbd>Ctrl</kbd><kbd>Q</kbd></p>
+</div>
+<div id="sources" class="section level2">
+<h2>Sources</h2>
+<ul>
+<li><strong>Tutorial</strong>: <a href="https://github.com/alphaCTzo7G/bug.n">github.com/alphaCTzo7G/bug.n</a></li>
+<li><strong>Basic documentation</strong>: <a href="https://github.com/fuhsjr00/bug.n">github.com/fuhsjr00/bug.n/doc</a></li>
+</ul>
+</div>
+</div>
+</body>
+</html>
