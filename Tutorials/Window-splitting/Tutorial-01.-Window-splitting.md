@@ -84,5 +84,5 @@ To quit bug.n cleanly use the following hotkey:
 
 ## Sources
 
-* **Tutorial**: [github.com/alphaCTzo7G/bug.n](https://github.com/alphaCTzo7G/bug.n)
+* **Tutorial**: github.com/alphaCTzo7G/bug.n
 * **Basic documentation**: [github.com/fuhsjr00/bug.n/doc](https://github.com/fuhsjr00/bug.n)
